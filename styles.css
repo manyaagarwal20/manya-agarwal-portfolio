@@ -121,13 +121,11 @@ a { color: inherit; text-decoration: none; }
   background-size: 36px 36px;
   mask-image: linear-gradient(to bottom, black, transparent);
 }
-.monogram {
-  position: relative; z-index: 2; width: 180px; height: 180px;
-  display: grid; place-items: center; border-radius: 50%;
-  font-family: "Manrope", sans-serif; font-size: 60px; font-weight: 800;
-  color: var(--ink); background: var(--lime);
-  box-shadow: 0 20px 80px rgba(200,255,85,.15);
-  letter-spacing: -.08em;
+.profile-photo {
+  position: relative; z-index: 2; width: 220px; height: 220px;
+  object-fit: cover; object-position: 50% 20%; border-radius: 50%;
+  border: 5px solid var(--lime);
+  box-shadow: 0 20px 80px rgba(200,255,85,.18);
 }
 .portrait-ring { position: absolute; border: 1px solid rgba(200,255,85,.25); border-radius: 50%; }
 .ring-one { width: 235px; height: 235px; }
@@ -241,6 +239,8 @@ a { color: inherit; text-decoration: none; }
 .takeaway { margin: 16px 0 20px; color: #939aa5; font-size: 11px; line-height: 1.55; }
 .verify-link { margin-top: auto; display: flex; justify-content: space-between; padding-top: 14px; border-top: 1px solid var(--line-dark); color: #c3c7cd; font-size: 11px; }
 .verify-link:hover { color: var(--lime); }
+.credential-actions { margin-top: auto; }
+.credential-actions .verify-link { min-height: 42px; align-items: center; }
 
 .contact-section { background: var(--lime); }
 .contact-inner { min-height: 430px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
