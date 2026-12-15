@@ -33,10 +33,14 @@ a { color: inherit; text-decoration: none; }
 }
 
 .nav-wrap {
-  position: absolute; z-index: 10; width: 100%; top: 0;
+  position: fixed; z-index: 30; width: 100%; top: 0;
   border-bottom: 1px solid var(--line-dark);
+  background: rgba(13, 17, 23, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 .nav { height: 82px; display: flex; align-items: center; justify-content: space-between; color: white; }
+.section, #top { scroll-margin-top: 82px; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
 .brand-photo {
   width: 42px; height: 42px; object-fit: cover; object-position: 50% 18%;
@@ -293,6 +297,7 @@ footer { background: var(--ink); color: #858c97; }
 
 @media (max-width: 620px) {
   .container { width: min(calc(100% - 28px), var(--container)); }
+  .section, #top { scroll-margin-top: 70px; }
   .nav { height: 70px; }
   .nav-links { top: 70px; }
   .brand > span:last-child { display: none; }
