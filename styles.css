@@ -38,10 +38,9 @@ a { color: inherit; text-decoration: none; }
 }
 .nav { height: 82px; display: flex; align-items: center; justify-content: space-between; color: white; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
-.brand-mark {
-  width: 38px; height: 38px; display: grid; place-items: center;
-  border: 1px solid rgba(255,255,255,.35); border-radius: 50%;
-  font-size: 12px; letter-spacing: 0.08em;
+.brand-photo {
+  width: 42px; height: 42px; object-fit: cover; object-position: 50% 18%;
+  border: 1px solid rgba(255,255,255,.45); border-radius: 50%;
 }
 .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14px; }
 .nav-links > a:not(.nav-contact) { color: #c9ccd2; transition: color .2s; }
